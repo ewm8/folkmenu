@@ -33,9 +33,9 @@
 
 ---
 
-## 📸 Screenshots
+## 📃 Changelogs
 
-> no screenshots :3
+> https://sites.google.com/view/folkmenu/strona-g%C5%82%C3%B3wna (sorry im poor)
 
 ---
 
